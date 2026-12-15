@@ -1,16 +1,24 @@
-# React + Vite
+# КР №5. SPA интернет-магазина на React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Студент
 
-Currently, two official plugins are available:
+ФИО: Рассудов Егор Алексеевич  
+Группа: ЭФБО-06-25
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Выбранный вариант
 
-## React Compiler
+React + Vite.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Тема КР №5
 
-## Expanding the ESLint configuration
+SPA-версия учебного интернет-магазина музыкальных инструментов «Симфония разрушения».
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Описание предметной области
+
+Учебный интернет-магазин музыкальных инструментов. Проект продолжает предметную область контрольных работ №1–4 и переводит её на компонентную архитектуру React.
+
+## Запуск проекта
+
+```bash
+npm install
+npm run dev
